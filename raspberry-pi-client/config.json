@@ -1,0 +1,9 @@
+{
+  "pc_api_url": "http://YOUR_PC_IP:5000/stats",
+  "screen_width": 480,
+  "screen_height": 320,
+  "framebuffer": "/dev/fb1",
+  "refresh_interval": 2,
+  "theme": "dark",
+  "show_local_pi_stats": false
+}
