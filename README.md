@@ -1,5 +1,7 @@
 # TinySysPanel
 
+> 中文说明：请查看 [README_CN.md](README_CN.md)
+
 TinySysPanel turns a Raspberry Pi 3.5-inch SPI display into a real-time PC hardware monitoring dashboard.
 
 TinySysPanel 可以把树莓派 3.5 寸 SPI 小屏变成电脑硬件监控副屏，适合桌搭、嵌入式学习和树莓派项目展示。
